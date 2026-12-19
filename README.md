@@ -20,13 +20,9 @@ This repository holds the web app: a landing page, a live monitoring console, an
 - `lucide-react` icons
 - Deployed on Netlify; the hero image is served through the Netlify Image CDN
 
-## Running locally
+## 🌐 Live Website
 
-```bash
-pnpm install
-netlify dev        # or: pnpm dev
-pnpm test          # unit tests for limit checks and the control loop
-```
+[Click here to visit my website](https://dischargeproof.netlify.app/)
 
 ## Roadmap
 
